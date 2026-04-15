@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anika Beauty & Hair Salon</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s, color 0.3s;
+    background: #fdf6f0;
+    color: #333;
+  }
+
+  header {
+    background: #b08968;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav {
+    background: #ddb892;
+    padding: 10px;
+    text-align: center;
+  }
+
+  nav a {
+    color: #333;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .card {
+    background: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  footer {
+    background: #b08968;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+
+  /* Dark Mode */
+  .dark {
+    background: #1e1e1e;
+    color: #f1f1f1;
+  }
+
+  .dark header,
+  .dark footer {
+    background: #333;
+  }
+
+  .dark nav {
+    background: #444;
+  }
+
+  .dark .card {
+    background: #2c2c2c;
+  }
+
+  button {
+    padding: 8px 15px;
+    border: none;
+    background: #6d4c41;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #5a3e36;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Anika Beauty & Hair Salon</h1>
+  <p>Owner: PREETI BARUA</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+  <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Welcome</h2>
+    <p>Relax, refresh, and glow at Anika Beauty & Hair Salon. We provide professional beauty and hair care services in a calm and soothing environment.</p>
+  </div>
+
+  <div class="card">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Hair Cutting & Styling</li>
+      <li>Facials & Skin Care</li>
+      <li>Hair Coloring</li>
+      <li>Bridal Makeup</li>
+      <li>Manicure & Pedicure</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +91 9452657838</p>
+    <p><strong>Location:</strong> Vikas Nagar, Lucknow, Uttar Pradesh</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Anika Beauty & Hair Salon</p>
+</footer>
+
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
